@@ -1,0 +1,19 @@
+# OpenMatch Environment Configuration Template
+# Copy this file to .env and fill in your values
+
+# Flask Configuration
+FLASK_ENV=development
+FLASK_SECRET_KEY=your-super-secret-key-change-in-production
+
+# Database Configuration
+DATABASE_URL=postgresql://username:password@localhost/openmatch
+
+# GitHub API Configuration
+GITHUB_TOKEN=your_github_personal_access_token
+
+# Optional: Override default settings
+# MAX_REPOS_PER_USER=100
+# MAX_ISSUES_PER_REPO=500
+# BATCH_SIZE=30
+# CACHE_TIMEOUT=3600
+# REQUESTS_PER_HOUR=5000
